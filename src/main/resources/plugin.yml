@@ -1,0 +1,13 @@
+name: SoulsPlugin
+version: 1.0
+main: com.souls.SoulsPlugin
+api-version: '1.21'
+description: Speed, Strength and Resistance soul shards with a main/side soul system.
+commands:
+  soul:
+    description: Soul commands
+    usage: /soul <give|swap|unequip|info>
+permissions:
+  souls.admin:
+    description: Allows giving soul shards
+    default: op
